@@ -75,3 +75,17 @@ Practicando explicar ideas técnicas de forma sencilla.
 ¿A qué me comprometo? 
 
 A resumir y confirmar acuerdos después de cada conversación importante.
+
+
+Commit #5 – Resolver para avanzar
+
+Aprendí que: los problemas se resuelven mejor en equipo si primero se entiende bien el problema, se reparten tareas y todos aportan ideas.
+Lo aplicaré cuando: tenga un bug o bloqueo en un proyecto; lo analizaré con mi equipo, probaré soluciones paso a paso y documentaré lo que funcionó.
+
+¿Cómo lo apliqué en la actividad? 
+
+Colaborando en los casos y en el armado de los dichos y figuras, escuchando las ideas de mis compañeros.
+
+¿A qué me comprometo? 
+
+A no quedarme bloqueado en silencio y a pedir una segunda mirada.
