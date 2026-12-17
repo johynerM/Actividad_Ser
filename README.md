@@ -40,3 +40,20 @@ Al plantear cómo actuaría en esa situación.
 ¿A qué me comprometo? 
 
 A proponer en vez de esperar cuando vea que algo no se organiza.
+
+Commit #3 – Coevaluación y trabajo en equipo (cambia el rol por el que tuviste: PO, SM, Dev o QA)
+
+Lo que aporté al equipo: como Product Owner, aporté ideas, orden, revisión de errores, comunicación y cumplí con mis tareas a tiempo.
+Lo que debo mejorar: escuchar más antes de proponer y comunicar a tiempo cuando tengo dudas o bloqueos.
+
+¿Qué aprendí? 
+
+Que el resultado del equipo depende de que cada rol cumpla y se comunique.
+
+¿Cómo lo apliqué? 
+
+Participando activamente en la daily y la retrospectiva.
+
+¿A qué me comprometo? 
+
+A pedir ayuda a tiempo y a valorar el aporte de los demás.
