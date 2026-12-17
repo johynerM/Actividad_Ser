@@ -114,3 +114,14 @@ Lo haré así: estudiando 1 hora diaria, haciendo un proyecto pequeño cada mes,
 ¿A qué me comprometo? 
 
 A mantener la constancia y revisar mi progreso cada mes.
+
+
+Commit #8 – Mi versión profesional
+
+Desempeño: en la simulación de selección laboral puse en práctica ética, liderazgo, trabajo en equipo, comunicación, resolución de problemas, manejo emocional y adaptabilidad. Me sentí más seguro en trabajo en equipo y noté que debo mejorar en mi comunicacion.
+Aprendizajes: que las habilidades blandas se complementan con las técnicas y que un buen perfil profesional también es actitud.
+Cómo contribuirán a mi desarrollo: me ayudarán a integrarme a un equipo, comunicarme con clientes, resolver problemas y seguir aprendiendo en la etapa productiva.
+
+¿A qué me comprometo? 
+
+A seguir practicando estas siete habilidades en cada proyecto.
