@@ -104,3 +104,13 @@ Que reconocer lo que siento me ayuda a decidir mejor.
 ¿A qué me comprometo? 
 
 A aplicar esa pausa cada vez que sienta presión.
+
+
+Commit #7 – Mi aprendizaje continuo
+
+En los próximos 3 meses aprenderé: backend y bases de datos (por ejemplo Node.js con SQL), para complementar lo que ya sé de HTML, CSS y JavaScript.
+Lo haré así: estudiando 1 hora diaria, haciendo un proyecto pequeño cada mes, siguiendo la documentación oficial y cursos gratuitos, y subiendo mis avances a GitHub.
+
+¿A qué me comprometo? 
+
+A mantener la constancia y revisar mi progreso cada mes.
