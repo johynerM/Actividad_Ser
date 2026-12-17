@@ -89,3 +89,18 @@ Colaborando en los casos y en el armado de los dichos y figuras, escuchando las 
 ¿A qué me comprometo? 
 
 A no quedarme bloqueado en silencio y a pedir una segunda mirada.
+
+Commit #6 – Reconozco y gestiono mis emociones (sé honesto, esto es personal)
+
+Situación/emoción identificada: en la actividad noté que sentí presión, frustración, nervios cuando estuvimos resolviendo como llevar las cosas usando todo y en poco tiempo.
+Cuando me enfrento a una situación difícil, normalmente me estreso pero resuelvo correctamente.
+Mi reacción habitual es apresurarme.
+Una acción concreta que puedo implementar es: respirar y pausar unos minutos antes de responder, y dividir el problema en partes pequeñas.
+
+¿Qué aprendí? 
+
+Que reconocer lo que siento me ayuda a decidir mejor.
+
+¿A qué me comprometo? 
+
+A aplicar esa pausa cada vez que sienta presión.
