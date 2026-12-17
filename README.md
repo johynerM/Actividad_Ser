@@ -57,3 +57,21 @@ Participando activamente en la daily y la retrospectiva.
 ¿A qué me comprometo? 
 
 A pedir ayuda a tiempo y a valorar el aporte de los demás.
+
+
+Commit #4 – Mi comunicación profesional
+
+Con clientes: usaré un lenguaje claro y sin tecnicismos, confirmaré que entendí el requerimiento antes de empezar y daré avances periódicos.
+Con compañeros: diré las cosas de forma respetuosa y directa, pediré ayuda cuando la necesite y daré retroalimentación constructiva.
+
+¿Qué aprendí? 
+
+Que explicar bien el código a las personas es tan importante como escribirlo.
+
+¿Cómo lo apliqué? 
+
+Practicando explicar ideas técnicas de forma sencilla.
+
+¿A qué me comprometo? 
+
+A resumir y confirmar acuerdos después de cada conversación importante.
